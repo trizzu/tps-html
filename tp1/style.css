@@ -1,0 +1,48 @@
+:root{
+    --background-color: rgb(123, 185, 196);
+    --alter-background-color: rgb(214, 241, 248);
+}
+
+h1{
+    text-align: center;
+    color: var(--alter-background-color);
+}
+
+p{
+    margin-right: 20px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 20px;
+    border:solid 1px black;
+    padding: 9px;
+    text-align: center;
+    background-color: var(--alter-background-color);
+}
+
+body{
+    background-color: var(--background-color);
+}
+
+.lista{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.ordenada{
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+}
+
+.desordenada{
+    display: flex;
+    flex-direction: column;
+    margin-right: 10px;
+}
+
+h2{
+    color: rgb(170, 49, 49);
+}
